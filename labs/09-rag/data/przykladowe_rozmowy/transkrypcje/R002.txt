@@ -1,0 +1,5 @@
+Konsultant: Dzień dobry, w czym mogę pomóc?
+Klient: Dzwonię w sprawie zamówienia Z101. Meble dotarły, ale brakuje dwóch uchwytów.
+Konsultant: Zgłoszę brakujące elementy do magazynu.
+Klient: Czy poniosę koszt przesyłki?
+Konsultant: Nie, uchwyty wyślemy bezpłatnie.

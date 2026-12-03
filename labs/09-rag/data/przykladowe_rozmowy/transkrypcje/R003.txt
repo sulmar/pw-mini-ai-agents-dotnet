@@ -1,0 +1,5 @@
+Konsultant: Dzień dobry, w czym mogę pomóc?
+Klient: Na fakturze FV202 widnieje nieprawidłowy adres firmy.
+Konsultant: Możemy wystawić korektę danych nabywcy.
+Klient: Kiedy otrzymam dokument?
+Konsultant: Do dwóch dni roboczych.

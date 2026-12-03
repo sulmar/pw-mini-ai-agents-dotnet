@@ -1,0 +1,5 @@
+Konsultant: Dzień dobry, w czym mogę pomóc?
+Klient: Czy realizujecie dostawy do Norwegii?
+Konsultant: Obecnie dostarczamy wyłącznie na terenie Polski.
+Klient: Rozumiem, dziękuję za informację.
+Konsultant: Dziękuję za kontakt.

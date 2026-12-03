@@ -1,0 +1,9 @@
+call_id,date,phone,transcript_file
+R001,2026-11-02,000-000-101,transkrypcje/R001.txt
+R002,2026-11-04,0048000000102,transkrypcje/R002.txt
+R003,2026-11-05,+48000000201,transkrypcje/R003.txt
+R004,2026-11-06,000 000 301,transkrypcje/R004.txt
+R005,2026-11-07,+48 000-000-401,transkrypcje/R005.txt
+R006,2026-11-09,000000999,transkrypcje/R006.txt
+R007,2026-11-10,48000000201,transkrypcje/R007.txt
+R008,2026-11-12,+48 (000) 000 102,transkrypcje/R008.txt

@@ -1,0 +1,5 @@
+Konsultant: Dzień dobry, w czym mogę pomóc?
+Klient: Chciałabym zwrócić lampę z zamówienia Z303.
+Konsultant: Proszę wypełnić formularz zwrotu.
+Klient: Kiedy otrzymam pieniądze?
+Konsultant: Do 14 dni od otrzymania zwróconego produktu.

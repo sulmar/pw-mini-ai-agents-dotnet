@@ -1,0 +1,5 @@
+Konsultant: Dzień dobry, w czym mogę pomóc?
+Klient: Potwierdzam, że brakujące uchwyty do Z101 już dotarły.
+Konsultant: Dziękuję. Zamykam zgłoszenie dotyczące brakujących elementów.
+Klient: Wszystko się zgadza.
+Konsultant: Dziękuję za potwierdzenie.

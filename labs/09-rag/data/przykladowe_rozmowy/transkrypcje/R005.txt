@@ -1,0 +1,5 @@
+Konsultant: Dzień dobry, w czym mogę pomóc?
+Klient: Urządzenie przestało działać po tygodniu użytkowania.
+Konsultant: Zarejestruję reklamację gwarancyjną RG401.
+Klient: Czy muszę dostarczyć urządzenie osobiście?
+Konsultant: Nie, zamówimy odbiór kurierski.

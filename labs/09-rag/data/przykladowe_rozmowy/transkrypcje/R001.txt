@@ -1,0 +1,5 @@
+Konsultant: Dzień dobry, w czym mogę pomóc?
+Klient: Dzień dobry, zamówienie Z101 miało dotrzeć wczoraj, ale nadal go nie ma.
+Konsultant: Przepraszam za opóźnienie. Magazyn potwierdził wysyłkę. Przewidywana dostawa to 4 listopada.
+Klient: Proszę o przesłanie numeru przesyłki.
+Konsultant: Wyślę go e-mailem jeszcze dzisiaj.

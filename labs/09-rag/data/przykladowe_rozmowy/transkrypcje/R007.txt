@@ -1,0 +1,5 @@
+Konsultant: Dzień dobry, w czym mogę pomóc?
+Klient: Przesyłka Z202 nie dotarła w terminie.
+Konsultant: Przewoźnik zgłosił awarię samochodu. Dostawa jest planowana na 12 listopada.
+Klient: Czy mogę zmienić adres dostawy?
+Konsultant: Tak, przekażę dyspozycję przewoźnikowi.
