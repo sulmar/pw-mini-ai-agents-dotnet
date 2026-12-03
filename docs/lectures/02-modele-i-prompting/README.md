@@ -362,6 +362,13 @@ ustrukturyzowane informacje.
 Sprawdzimy, jak wybór modelu i sposób formułowania instrukcji
 wpływają na jakość uzyskiwanych wyników.
 
+## Prezentacja gościa
+
+**Prompt engineering i wybór modelu w chatbocie administracyjnym**
+
+- Autor: Barbara Gawlik
+- Prezentacja: [Minionek — Prompt engineering i wybór modelu (PDF)](./slides/Minionek_Prompt_engineering_Wyb%C3%B3r_modelu.pdf)
+
 ## Na kolejnym wykładzie
 
 ### Tool Calling i MCP — jak udostępnić modelowi narzędzia?

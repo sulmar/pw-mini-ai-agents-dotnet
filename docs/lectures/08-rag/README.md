@@ -4,6 +4,13 @@
 
 > Materiały w przygotowaniu.
 
+## Prezentacja gościa
+
+**Przetwarzanie danych pod RAG** (Minionek)
+
+- Autor: Barbara Gawlik
+- Prezentacja: [Minionek — Przetwarzanie danych pod RAG (PDF)](./slides/Minionek_Przetwarzanie_danych_pod_RAG.pdf)
+
 ## Demonstracja
 
 ### 1. Demonstracja w Ollama
