@@ -6,7 +6,7 @@
 
 ## Wymagania
 
-Do uruchomienia notebooka [`src/embedding-csharp-notebook.ipynb`](src/embedding-csharp-notebook.ipynb) potrzebujesz:
+Do uruchomienia notebooka [`embedding-csharp-notebook.ipynb`](../../../labs/07-embeddings/src/embedding-csharp-notebook.ipynb) potrzebujesz:
 
 | Wymaganie | Do czego? |
 |---|---|
