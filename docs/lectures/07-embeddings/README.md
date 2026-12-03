@@ -11,17 +11,23 @@ Do uruchomienia notebooka [`src/embedding-csharp-notebook.ipynb`](src/embedding-
 | Wymaganie | Do czego? |
 |---|---|
 | [.NET SDK 10](https://dotnet.microsoft.com/download) | Kernel .NET (C#). Pakiety Plotly.NET wymagają .NET 10. |
-| [Visual Studio Code](https://code.visualstudio.com/) z rozszerzeniem [Polyglot Notebooks](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.dotnet-interactive-vscode) | Uruchamianie notebooka `.ipynb` z kodem C#. |
+| [Jupyter](https://jupyter.org/) (JupyterLab albo [VS Code](https://code.visualstudio.com/) z rozszerzeniem [Jupyter](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)) | Uruchamianie notebooka `.ipynb`. |
+| Kernel [.NET Interactive](https://github.com/dotnet/interactive) | Kernel **.NET (C#)** dla Jupytera. |
 | [Ollama](https://ollama.com/) z modelem `embeddinggemma` (ok. 622 MB) | Lokalne embeddingi w sekcjach 8–11. Klucz API nie jest potrzebny. |
 | Dostęp do internetu przy pierwszym uruchomieniu | Pobranie pakietów NuGet: `Plotly.NET.CSharp`, `Plotly.NET.Interactive`, `UMAP`. |
 
 ### Przygotowanie
 
-1. Zainstaluj rozszerzenie Polyglot Notebooks:
+1. Zainstaluj Jupytera i kernel .NET (C#):
 
    ```bash
-   code --install-extension ms-dotnettools.dotnet-interactive-vscode
+   uv tool install --python 3.12 jupyterlab --with-executables-from jupyter-core
+   dotnet tool install -g Microsoft.dotnet-interactive
+   dotnet interactive jupyter install
+   jupyter kernelspec list   # powinien pokazać .net-csharp
    ```
+
+   Zamiast `uv` możesz użyć `pip install jupyterlab`. Rozszerzenie Polyglot Notebooks nie jest potrzebne — Microsoft oznaczył je jako przestarzałe.
 
 2. Pobierz model embeddingów:
 
@@ -37,7 +43,7 @@ Do uruchomienia notebooka [`src/embedding-csharp-notebook.ipynb`](src/embedding-
 
 ### Uruchomienie
 
-1. Otwórz notebook w VS Code.
+1. Otwórz notebook w VS Code (rozszerzenie Jupyter) albo w przeglądarce: `jupyter lab`.
 2. Wybierz kernel **.NET (C#)**.
 3. Uruchamiaj komórki po kolei (**Shift + Enter**) albo wszystkie naraz (**Run All**).
 
