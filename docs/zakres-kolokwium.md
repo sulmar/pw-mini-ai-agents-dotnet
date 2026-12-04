@@ -1,0 +1,10 @@
+## Zagadnienia na kolokwium
+1. Kim jest agent? (agent AI, autonomia, cel, pętla: obserwacja → decyzja → działanie, LLM vs agent)
+2. Modele i prompting (LLM, rodzaje modeli: lokalne i chmurowe, temperatura, prompt, zero-shot / one-shot / few-shot, structured output, walidacja)
+3. Tool calling (function invocation, wybór narzędzia, opisy narzędzi, sekwencje wywołań, bezpieczeństwo i kontrola działań, Code Execution)
+4. MCP (tools, resources, prompts, host / client / server, transport, MCP Inspector)
+5. Skills (SKILL.md, progressive disclosure, skill a narzędzie, skill a MCP prompt)
+6. Code execution (code generation, code execution, sandboxing, iteracyjne poprawianie kodu)
+7. Embeddings (wektory, embeddingi, podobieństwo cosinusowe, wyszukiwanie semantyczne)
+8. RAG (retrieval-augmented generation, wyszukiwanie wektorowe, przygotowanie danych, chunking, normalizacja, fakty)
+9. Multi-agent (architektura agentów, wzorce współpracy: sekwencja, praca równoległa, koordynator; komunikacja między agentami)
